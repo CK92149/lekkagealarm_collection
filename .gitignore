@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.env.local
+.env.*
+*.log
+*.pot
+*.pyc
+.DS_Store
+/staticfiles/
+/media/
+.idea/
+.vscode/
+.coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+celerybeat-schedule
+*.pid
+*.bak
+
+# Docker
+*.pid
+*.seed
+*.orig
+node_modules/
